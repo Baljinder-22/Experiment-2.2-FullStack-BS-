@@ -1,15 +1,13 @@
 {
   "files": {
-    "main.css": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/static/css/main.8010e38d.css",
-    "main.js": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/static/js/main.3ea6d41e.js",
-    "static/js/453.066e2fbc.chunk.js": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/static/js/453.066e2fbc.chunk.js",
-    "index.html": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/index.html",
-    "main.8010e38d.css.map": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/static/css/main.8010e38d.css.map",
-    "main.3ea6d41e.js.map": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/static/js/main.3ea6d41e.js.map",
-    "453.066e2fbc.chunk.js.map": "/Baljinder-22/Experiment-2.2-FullStack-BS-.git/static/js/453.066e2fbc.chunk.js.map"
+    "main.css": "/Experiment-2.2-FullStack-BS-/static/css/main.c10ce536.css",
+    "main.js": "/Experiment-2.2-FullStack-BS-/static/js/main.6a099610.js",
+    "index.html": "/Experiment-2.2-FullStack-BS-/index.html",
+    "main.c10ce536.css.map": "/Experiment-2.2-FullStack-BS-/static/css/main.c10ce536.css.map",
+    "main.6a099610.js.map": "/Experiment-2.2-FullStack-BS-/static/js/main.6a099610.js.map"
   },
   "entrypoints": [
-    "static/css/main.8010e38d.css",
-    "static/js/main.3ea6d41e.js"
+    "static/css/main.c10ce536.css",
+    "static/js/main.6a099610.js"
   ]
 }
